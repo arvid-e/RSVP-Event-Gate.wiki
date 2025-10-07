@@ -5,7 +5,14 @@ Provide a service for sending invites to events and collect information about th
 * Event organizers.
 ## 1.3 Intended Use
 Used by event organizers to send out invites to guests to collect information and to know how many will attend the event.
+
 ## 1.4 Product Scope
+#### Functionality
+* Data persistance using MongoDB.
+* Form for signing up for an event.
+* Display list of attendees for an event.
+* Display information about the attendees.
+
 ### Validation
 * **Real-Time Validation**
   * The fields in the form should all be validated instantly using the common-string-validator module.
@@ -14,16 +21,9 @@ Used by event organizers to send out invites to guests to collect information an
 * **Visual feedback**
   * Instant visual feedback should be provided to be able to see when a field is valid or not using colors.
 
-#### Functionality
-* Data persistance using MongoDB.
-* Form for signing up for an event.
-* Display list of attendees for an event.
-* Display information about the attendees.
-
 ### Out of Scope
 * User accounts
 * Sending Emails
-* Multi-Event management
 * Search filtering
 
 ## 1.5 Definitions and Acronyms
@@ -47,33 +47,33 @@ The RSVP Event Gate application will depend on the module **common-string-valida
 
 **1.1. General Requirements**
 FR-1.1.1: A sign-up form for attendees MUST exist.  
-FR-1.1.2: It MUST be possible for the event organizer to see all attendees in a list.
-FR-1.1.2: It MUST be possible for the event organizer be able to create new event invitations.
+FR-1.1.2: It MUST be possible for the event organizer to see all attendees in a list.  
+FR-1.1.2: It MUST be possible for the event organizer be able to create new event invitations.  
 
 **1.2. Form Requirements
-FR-1.2.1: The sign-up form MUST contain fields for Email, password, name, links and attendance.  
+FR-1.2.1: The sign-up form MUST contain fields for Email, password, name, links and attendance.   
 
 
 ### 2. Validation Requirements 
 
 **2.1. Email Validation**  
 FR-2.1.1: The sign-up form MUST validate that the Email format is correct using the common-string-validator module.  
-FR-2.1.2: Feedback MUST be displayed showing when the Email field is valid or not valid.
+FR-2.1.2: Feedback MUST be displayed showing when the Email field is valid or not valid.  
 
 **2.2. Username Validation**  
-FR-2.2.1: The sign-up form MUST validate that the username format is correct using the common-string-validator module. 
-FR-2.2.2: Feedback MUST be displayed showing when the username field is valid or not valid.
+FR-2.2.1: The sign-up form MUST validate that the username format is correct using the common-string-validator module.  
+FR-2.2.2: Feedback MUST be displayed showing when the username field is valid or not valid.  
 
 **2.3. Date Validation**  
 FR-2.3.1: The sign-up form MUST validate that the date format is correct using the common-string-validator module, for the generated form date.  
 
 **2.4. URL Validation**  
-FR-2.4.1: The sign-up form MUST validate that the URL's added are valid using the common-string-validator module. 
-FR-2.4.2: It MUST be possible to tell the difference when the url is valid or not valid.  
+FR-2.4.1: The sign-up form MUST validate that the URL's added are valid using the common-string-validator module.  
+FR-2.4.2: It MUST be possible to tell the difference when the url is valid or not valid.   
 
 **2.5. Password Validation**  
-FR-2.5.1: The sign-up form MUST validate that the password is safe enough using the common-string-validator module. 
-FR-2.5.2: It MUST be possible to tell the difference when the password is valid or not valid. 
+FR-2.5.1: The sign-up form MUST validate that the password is safe enough using the common-string-validator module.  
+FR-2.5.2: It MUST be possible to tell the difference when the password is valid or not valid.  
 
 **2.5. Form Validation**  
 FR-2.1.2: The sign-up form CANNOT be submitted if at least one field is not valid.  
@@ -81,7 +81,7 @@ FR-2.1.3: It MUST be possible to tell the difference when all fields are valid o
 
 ### 3. Data Persistence Requirements
 FR-3.1.1: The System MUST initialize a MongoDB connection upon application load.  
-FR-3.1.2: The System MUST save successfully validated RSVP data to the 'rsvps' collection.
+FR-3.1.2: The System MUST save successfully validated RSVP data to the 'rsvps' collection.  
 
 ## 3.2 Non-Functional Requirements
 ## 3.2.1 Performance (e.g., "95% of requests shall return in under 2 seconds")
