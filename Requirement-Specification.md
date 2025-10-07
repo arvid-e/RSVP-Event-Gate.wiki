@@ -45,7 +45,7 @@ The RSVP Event Gate application will depend on the module **common-string-valida
 ### 1. Core Requirements
 
 
-**1.1. General Requirements**
+**1.1. General Requirements**  
 FR-1.1.1: A sign-up form for attendees MUST exist.  
 FR-1.1.2: It MUST be possible for the event organizer to see all attendees in a list.  
 FR-1.1.2: It MUST be possible for the event organizer be able to create new event invitations.  
