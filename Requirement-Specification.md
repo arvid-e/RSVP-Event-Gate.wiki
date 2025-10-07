@@ -41,12 +41,52 @@ The RSVP Event Gate application will depend on the module **common-string-valida
 
 # 3. System Features and Requirements
 ## 3.1 Functional Requirements
-## 3.1.1 Numbered and Described
-## 3.1.2 EARS format: "When [event], the system shall [response]")
-## 3.1.3 Include Specification by Example or BDD format (e.g., Gherkin)
+
+### 1. Core Requirements
+
+
+**1.1. General Requirements**
+FR-1.1.1: A sign-up form for attendees MUST exist.  
+FR-1.1.2: It MUST be possible for the event organizer to see all attendees in a list.
+FR-1.1.2: It MUST be possible for the event organizer be able to create new event invitations.
+
+**1.2. Form Requirements
+FR-1.2.1: The sign-up form MUST contain fields for Email, password, name, links and attendance.  
+
+
+### 2. Validation Requirements 
+
+**2.1. Email Validation**  
+FR-2.1.1: The sign-up form MUST validate that the Email format is correct using the common-string-validator module.  
+FR-2.1.2: Feedback MUST be displayed showing when the Email field is valid or not valid.
+
+**2.2. Username Validation**  
+FR-2.2.1: The sign-up form MUST validate that the username format is correct using the common-string-validator module. 
+FR-2.2.2: Feedback MUST be displayed showing when the username field is valid or not valid.
+
+**2.3. Date Validation**  
+FR-2.3.1: The sign-up form MUST validate that the date format is correct using the common-string-validator module, for the generated form date.  
+
+**2.4. URL Validation**  
+FR-2.4.1: The sign-up form MUST validate that the URL's added are valid using the common-string-validator module. 
+FR-2.4.2: It MUST be possible to tell the difference when the url is valid or not valid.  
+
+**2.5. Password Validation**  
+FR-2.5.1: The sign-up form MUST validate that the password is safe enough using the common-string-validator module. 
+FR-2.5.2: It MUST be possible to tell the difference when the password is valid or not valid. 
+
+**2.5. Form Validation**  
+FR-2.1.2: The sign-up form CANNOT be submitted if at least one field is not valid.  
+FR-2.1.3: It MUST be possible to tell the difference when all fields are valid or not valid.  
+
+### 3. Data Persistence Requirements
+FR-3.1.1: The System MUST initialize a MongoDB connection upon application load.  
+FR-3.1.2: The System MUST save successfully validated RSVP data to the 'rsvps' collection.
+
 ## 3.2 Non-Functional Requirements
 ## 3.2.1 Performance (e.g., "95% of requests shall return in under 2 seconds")
-## 3.2.2 Security (e.g., "Only authenticated users can access admin API")
+## 3.2.2 Security
+
 ## 3.2.3 Usability, Reliability, Compliance
 ## 3.3 External Interface Requirements
 ## 3.3.1 Performance Requirements
@@ -57,13 +97,4 @@ The RSVP Event Gate application will depend on the module **common-string-valida
 ## 3.4 System Features
 
 ## 4. Other Requirements
-## 4.1 Database Requirements
-## 4.2 Legal and Regulatory Requirements
-## 4.3 Internationalization and Localization
-## 4.4 Risk Management (FMEA Matrix)
-
-# 5. Appendices
-
-## 5.1 Glossary
-## 5.2 Use Cases and Diagrams
-## 5.3 To Be Determined (TBD) List
+## 4.1 Legal and Regulatory Requirements
