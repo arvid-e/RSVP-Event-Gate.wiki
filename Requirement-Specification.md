@@ -15,6 +15,7 @@ Used by event organizers to send out invites to guests to collect information an
   * Instant visual feedback should be provided to be able to see when a field is valid or not using colors.
 
 #### Functionality
+* Data persistance using MongoDB.
 * Form for signing up for an event.
 * Display list of attendees for an event.
 * Display information about the attendees.
