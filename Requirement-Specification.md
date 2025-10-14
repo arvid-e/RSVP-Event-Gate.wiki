@@ -75,9 +75,9 @@ FR-2.4.2: It MUST be possible to tell the difference when the url is valid or no
 FR-2.5.1: The sign-up form MUST validate that the password is safe enough using the common-string-validator module.  
 FR-2.5.2: It MUST be possible to tell the difference when the password is valid or not valid.  
 
-**2.5. Form Validation**  
-FR-2.1.2: The sign-up form CANNOT be submitted if at least one field is not valid.  
-FR-2.1.3: It MUST be possible to tell the difference when all fields are valid or not valid.  
+**2.6. Form Validation**  
+FR-2.6.2: The sign-up form CANNOT be submitted if at least one field is not valid.  
+FR-2.6.3: It MUST be possible to tell the difference when all fields are valid or not valid.  
 
 ### 3. Data Persistence Requirements
 FR-3.1.1: The System MUST initialize a MongoDB connection upon application load.  
