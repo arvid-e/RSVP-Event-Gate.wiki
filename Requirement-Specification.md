@@ -84,17 +84,7 @@ FR-3.1.1: The System MUST initialize a MongoDB connection upon application load.
 FR-3.1.2: The System MUST save successfully validated RSVP data to the 'rsvps' collection.  
 
 ## 3.2 Non-Functional Requirements
-## 3.2.1 Performance (e.g., "95% of requests shall return in under 2 seconds")
-## 3.2.2 Security
-
-## 3.2.3 Usability, Reliability, Compliance
-## 3.3 External Interface Requirements
-## 3.3.1 Performance Requirements
-## 3.3.2 Safety Requirements
-## 3.3.3 Security Requirements
-## 3.3.4 Software Quality Attributes
-## 3.3.5 Business Rules  
-## 3.4 System Features
+## 3.2.1 Security
 
 ## 4. Other Requirements
 ## 4.1 Legal and Regulatory Requirements
