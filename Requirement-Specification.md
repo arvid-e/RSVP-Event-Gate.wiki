@@ -82,8 +82,8 @@ FR-2.6.2: The sign-up form CANNOT be submitted if at least one field is not vali
 FR-2.6.3: It MUST be possible to tell the difference when all fields are valid or not valid.  
 
 ### 3. Data Persistence Requirements
-FR-3.1.1: The System MUST initialize a MongoDB connection upon application load.  
-FR-3.1.2: The System MUST save successfully validated RSVP data to the 'rsvps' collection.  
+FR-3.1.1: The answers MUST be saved persistently.
+ 
 
 ## 3.2 Non-Functional Requirements
 ## 3.2.1 Security
