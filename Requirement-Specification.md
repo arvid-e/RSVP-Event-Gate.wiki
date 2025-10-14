@@ -72,7 +72,7 @@ FR-2.4.1: The sign-up form MUST validate that the URL's added are valid using th
 FR-2.4.2: It MUST be possible to tell the difference when the url is valid or not valid.   
 
 **2.5. Password Validation**  
-FR-2.5.1: A password can be used to edit a submitted form.
+FR-2.5.1: A password can be used to edit a submitted form.  
 FR-2.5.2: The sign-up form MUST validate that the password is safe enough using the common-string-validator module.  
 FR-2.5.3: It MUST be possible to tell the difference when the password is valid or not valid.  
 
