@@ -46,45 +46,45 @@ The RSVP Event Gate application will depend on the module **common-string-valida
 
 
 **1.1. General Requirements**  
-FR-1.1.1: A sign-up form for attendees MUST exist.  
-FR-1.1.2: It MUST be possible for the event organizer to see all attendees in a list.  
-FR-1.1.2: It MUST be possible for the event organizer be able to create new event invitations.  
+- FR-1.1.1: A sign-up form for attendees MUST exist.  
+- FR-1.1.2: It MUST be possible for the event organizer to see all attendees in a list.  
+- FR-1.1.2: It MUST be possible for the event organizer be able to create new event invitations.  
 
 **1.2. Form Requirements**  
-FR-1.2.1: The sign-up form MUST contain fields for Email, password, name, links and attendance.   
+- FR-1.2.1: The sign-up form MUST contain fields for Email, password, name, links and attendance.   
 
 
 ### 2. Validation Requirements 
 
 **2.1. Email Validation**  
-FR-2.1.1: The sign-up form MUST validate that the Email format is correct using the common-string-validator module.  
-FR-2.1.2: Feedback MUST be displayed showing when the Email field is valid or not valid.  
+- FR-2.1.1: The sign-up form MUST validate that the Email format is correct using the common-string-validator module.  
+- FR-2.1.2: Feedback MUST be displayed showing when the Email field is valid or not valid.  
 
 **2.2. Username Validation**  
-FR-2.2.1: The sign-up form MUST validate that the username format is correct using the common-string-validator module.  
-FR-2.2.2: Feedback MUST be displayed showing when the username field is valid or not valid.  
+- FR-2.2.1: The sign-up form MUST validate that the username format is correct using the common-string-validator module.  
+- FR-2.2.2: Feedback MUST be displayed showing when the username field is valid or not valid.  
 
 **2.3. Date Validation**  
-FR-2.3.1: The sign-up form MUST validate that the date format is correct using the common-string-validator module, for the generated form date.  
+- FR-2.3.1: The sign-up form MUST validate that the date format is correct using the common-string-validator module, for the generated form date.  
 
 **2.4. URL Validation**  
-FR-2.4.1: The sign-up form MUST validate that the URL's added are valid using the common-string-validator module.  
-FR-2.4.2: It MUST be possible to tell the difference when the url is valid or not valid.   
+- FR-2.4.1: The sign-up form MUST validate that the URL's added are valid using the common-string-validator module.  
+- FR-2.4.2: It MUST be possible to tell the difference when the url is valid or not valid.   
 
 **2.5. Password Validation**  
-FR-2.5.1: A password can be used to edit a submitted form.  
-FR-2.5.2: The sign-up form MUST validate that the password is safe enough using the common-string-validator module.  
-FR-2.5.3: It MUST be possible to tell the difference when the password is valid or not valid.  
+- FR-2.5.1: A password can be used to edit a submitted form.  
+- FR-2.5.2: The sign-up form MUST validate that the password is safe enough using the common-string-validator module.  
+- FR-2.5.3: It MUST be possible to tell the difference when the password is valid or not valid.  
 
 **2.6. Form Validation**  
-FR-2.6.2: The sign-up form CANNOT be submitted if at least one field is not valid.  
-FR-2.6.3: It MUST be possible to tell the difference when all fields are valid or not valid.  
+- FR-2.6.2: The sign-up form CANNOT be submitted if at least one field is not valid.  
+- FR-2.6.3: It MUST be possible to tell the difference when all fields are valid or not valid.  
 
 ### 3. Data Persistence Requirements
-FR-3.1.1: The answers MUST be saved persistently.
+- FR-3.1.1: The answers MUST be saved persistently.
 
 ### 4. Server Requirements
-FR-4.1.1: The application MUST be accessable from a server.
+- FR-4.1.1: The application MUST be accessable from a server.
  
 
 ## 3.2 Non-Functional Requirements
