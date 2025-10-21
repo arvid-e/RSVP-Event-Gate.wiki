@@ -1,5 +1,5 @@
 # Tests
-Unite tests has been made for the application. These tests cover the backend to make sure the services and controller are working propery.
+Unit tests has been made for the application. These tests cover the backend to make sure the services and controller are working propery. 
 
 ## Running the tests
 
