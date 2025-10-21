@@ -85,10 +85,8 @@ The RSVP Event Gate application will depend on the module **common-string-valida
 
 ### 4. Server Requirements
 - FR-4.1.1: The application MUST be accessable from a server.
- 
 
-## 3.2 Non-Functional Requirements
-## 3.2.1 Security
 
-## 4. Other Requirements
-## 4.1 Legal and Regulatory Requirements
+
+
+
