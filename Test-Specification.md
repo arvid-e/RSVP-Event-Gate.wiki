@@ -27,9 +27,9 @@ Steps:
 Requirement ID | Test ID | Description | Result
 -- | -- | -- | --
 FR1.1.1 | TC1.1  | Verify user can access an answer form and attendee list | PASS
-FR1.1.2  | TC1.1 | | PASS
-FR1.1.3  | TC1.1  | | FAIL
-FR1.2.1  | TC1.1  |  | FAIL
+FR1.1.2  | TC1.1 | Verify that attendee can be viewed in a list| PASS
+FR1.1.3  | TC1.1  | Verify that it is possible to create new events | FAIL
+FR1.2.1  | TC1.1  | Very that the correct fields exist on the answer form | PASS
 
 
 
