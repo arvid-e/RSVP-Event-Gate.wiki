@@ -22,6 +22,13 @@ Steps:
 5. Press create event.
 6. Check on the home page if your event has been added to the list.
 
+### Expected result
+
+- An answer form exists that contains the following fields:
+  - Name, Email, Password, Link, Date
+- It is possible to see a list of attendees.
+
+
 ### Result
 
 Requirement ID | Test ID | Description | Result
