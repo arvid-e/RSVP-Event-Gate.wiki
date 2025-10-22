@@ -58,9 +58,15 @@ Set up your MongoDB configuration in your environment variables.
 `MONGO_URI`
 
 **Run the Application:**
+The application is meant to be ran as two services.
 
+Frontend service:
+`cd client`
+`npm build`
+
+Bcakend service:
+`cd server`
 `npm start`
-
 
 ## Running example
 
