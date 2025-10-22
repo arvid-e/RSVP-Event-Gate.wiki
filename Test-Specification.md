@@ -2,7 +2,7 @@
 This application is covered by unit tests and manual tests to make sure the core requirements are covered and that the backend is functioning properly. 
 
 # Unit tests
-Unit tests has been made for the application. These tests are made using **Vitest** cover the backend to make sure the services, controller and routes are working propery. 
+Unit tests has been made for the application. These tests are made using **Vitest** and cover the backend to make sure the services, controller and routes are working propery. 
 
 ## Running the tests
 
