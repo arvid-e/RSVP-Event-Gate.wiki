@@ -60,11 +60,11 @@ Set up your MongoDB configuration in your environment variables.
 **Run the Application:**
 The application is meant to be ran as two services.
 
-Frontend service:
+Frontend service:  
 `cd client`
 `npm build`
 
-Bcakend service:
+Bcakend service:  
 `cd server`
 `npm start`
 
