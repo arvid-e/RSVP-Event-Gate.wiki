@@ -1,3 +1,5 @@
 # Backlog
+<img width="1026" height="551" alt="Screenshot from 2025-10-22 13-22-49" src="https://github.com/user-attachments/assets/50b587b2-9237-4786-9a94-639d0e6f8168" />
 
-<img width="1170" height="614" alt="Screenshot from 2025-10-21 15-13-40" src="https://github.com/user-attachments/assets/336a5ed3-9cbb-4844-83df-1e79263919e1" />
+
+
