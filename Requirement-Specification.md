@@ -1,10 +1,10 @@
 # 1. Introduction
 ## 1.1 Purpose
-Provide a service for sending invites to events and collect information about the attendees.
+Provide a service for taking attendance to events and collect information about the attendees.
 ## 1.2 Intended Audience
 * Event organizers.
 ## 1.3 Intended Use
-Used by event organizers to send out invites to guests to collect information and to know how many will attend the event.
+Used by event organizers to guests to collect information about how many people will attend the event and information of about the attendees.
 
 ## 1.4 Product Scope
 #### Functionality
@@ -51,7 +51,7 @@ The RSVP Event Gate application will depend on the module **common-string-valida
 - FR-1.1.2: It MUST be possible be able to create new events.  
 
 **1.2. Form Requirements**  
-- FR-1.2.1: The sign-up form MUST contain fields for Email, password, name, links and attendance.   
+- FR-1.2.1: The sign-up form MUST contain fields for Email, password, name, links and date.   
 
 
 ### 2. Validation Requirements 
